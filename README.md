@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Portfolio Website (Flask)
 
@@ -32,3 +33,6 @@ python app.py
 ## Environment
 
 - `SECRET_KEY` (optional): set to any random string for production.
+=======
+# EngrShabirpf
+>>>>>>> ebaa44b570f9193781c8e21bd92122a2fe3a55d1
