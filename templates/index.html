@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>AI & Data Science Engineer<br>Django • Flask • FastAPI Developer</h1>
+    <p>
+      Computer Systems Engineer specializing in Machine Learning, Deep Learning, NLP, LangChain, and Data Science.
+      I build AI-powered applications and robust APIs with Django, Flask, and FastAPI.
+    </p>
+    <div class="badges">
+      <span class="badge">Python</span>
+      <span class="badge">TensorFlow</span>
+      <span class="badge">PyTorch</span>
+      <span class="badge">LangChain</span>
+      <span class="badge">Django</span>
+      <span class="badge">Flask</span>
+      <span class="badge">FastAPI</span>
+    </div>
+    <p style="margin-top:16px">
+      <a class="button" href="{{ url_for('projects') }}">See Projects</a>
+      <a style="margin-left:12px" href="{{ url_for('contact') }}">Contact Me →</a>
+    </p>
+  </div>
+  <div class="card">
+    <h3>Featured Projects</h3>
+    <div class="grid">
+      {% for p in projects %}
+      <div class="card">
+        <h3>{{ p.title }}</h3>
+        <div class="meta">{{ p.stack|join(', ') }}</div>
+        <p>{{ p.summary }}</p>
+        {% if p.link %}<p><a href="{{ p.link }}" target="_blank">View Repo/Live</a></p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

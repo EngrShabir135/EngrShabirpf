@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Projects</h2>
+<div class="grid cols-3">
+  {% for p in projects %}
+  <div class="card">
+    <h3>{{ p.title }}</h3>
+    <div class="meta">{{ p.stack|join(', ') }}</div>
+    <p>{{ p.summary }}</p>
+    <ul>
+      {% for bullet in p.details %}
+      <li>{{ bullet }}</li>
+      {% endfor %}
+    </ul>
+    {% if p.link %}<p><a href="{{ p.link }}" target="_blank">View Repo/Live</a></p>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

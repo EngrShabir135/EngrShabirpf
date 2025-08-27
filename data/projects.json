@@ -1,0 +1,96 @@
+[
+  {
+    "title": "AI Chatbot with LangChain & OpenAI",
+    "summary": "Context-aware chatbot using LangChain for tooling and retrieval; deployed via FastAPI.",
+    "stack": [
+      "Python",
+      "LangChain",
+      "OpenAI",
+      "FastAPI",
+      "FAISS"
+    ],
+    "details": [
+      "Integrated retrieval-augmented generation with vector search",
+      "Configurable tools and prompt templates for domain adaptation",
+      "REST API for chat sessions with stateless authentication"
+    ],
+    "link": ""
+  },
+  {
+    "title": "FMCG Sales Dashboard & Insights",
+    "summary": "Interactive analytics for coverage, VPO, and margins across multiple regions.",
+    "stack": [
+      "Python",
+      "Pandas",
+      "Power BI",
+      "SQL"
+    ],
+    "details": [
+      "Automated ETL with Pandas for weekly updates",
+      "KPI tracking and anomaly detection",
+      "Export-ready visuals and executive summary"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Image Classification (CNN)",
+    "summary": "Multi-class image classifier with TensorFlow/Keras and experiment tracking.",
+    "stack": [
+      "TensorFlow",
+      "Keras",
+      "NumPy",
+      "Matplotlib"
+    ],
+    "details": [
+      "Data augmentation and transfer learning",
+      "Confusion matrix and ROC-based evaluation",
+      "SavedModel export and simple Flask demo"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Django Web App (Auth + CRUD)",
+    "summary": "Production-ready Django app with user auth and REST endpoints.",
+    "stack": [
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL"
+    ],
+    "details": [
+      "JWT-based authentication",
+      "Reusable app structure and signals",
+      "Admin customizations and filters"
+    ],
+    "link": ""
+  },
+  {
+    "title": "Flask Microservice",
+    "summary": "Lightweight Flask service exposing ML inference endpoint.",
+    "stack": [
+      "Flask",
+      "Gunicorn",
+      "Docker"
+    ],
+    "details": [
+      "Input validation and error handling",
+      "Batch and realtime inference modes",
+      "Dockerized for easy deployment"
+    ],
+    "link": ""
+  },
+  {
+    "title": "FastAPI ML Serving",
+    "summary": "FastAPI app serving a scikit-learn model with async endpoints.",
+    "stack": [
+      "FastAPI",
+      "uvicorn",
+      "scikit-learn"
+    ],
+    "details": [
+      "Pydantic schemas for strong typing",
+      "Background tasks for long jobs",
+      "OpenAPI docs at /docs"
+    ],
+    "link": ""
+  }
+]
